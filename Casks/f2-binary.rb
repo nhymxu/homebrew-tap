@@ -1,7 +1,7 @@
 cask "f2-binary" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.2.2"
+  version "2.3.0"
   sha256 :no_check
 
   url "https://github.com/ayoisaiah/f2/releases/download/v#{version}/f2_#{version}_darwin_#{arch}.tar.gz"
