@@ -1,5 +1,5 @@
 cask "terax" do
-  version "0.9.0"
+  version "1.0.1"
   sha256 :no_check
   depends_on arch: :arm64
 
