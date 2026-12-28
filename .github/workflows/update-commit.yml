@@ -35,6 +35,8 @@ jobs:
             repo: valeriy777-ua/SoundKnobs
           - name: terax
             repo: crynta/terax-ai
+          - name: tailremote
+            repo: LewisOrton/tailremote
           - name: 3utools
             repo: 3utools
     steps:
